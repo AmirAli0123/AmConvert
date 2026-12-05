@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/images/amconvert-preview.jpg" alt="AmConvert application preview" width="100%" />
+  <img src="docs/images/amconvert-preview.webp" alt="AmConvert application preview" width="100%" />
 </p>
 
 <p align="center">
@@ -22,7 +22,7 @@
 
 **AmConvert** is a web-based toolkit for everyday file conversion and processing. It brings common file tasks together in one place, with a focus on a simple workflow, a polished interface, and browser-side processing wherever practical.
 
-> **Live demo:** GitHub Pages deployment is being set up.
+> **Live demo:** [Open AmConvert](https://amirali0123.github.io/AmConvert/)
 
 ## Features
 
