@@ -1,8 +1,12 @@
 # AmConvert
 
 <p align="center">
-  <strong>A modern, browser-first file conversion toolkit.</strong><br />
-  Convert, process, and organize files with a clean interface — while keeping control of your files.
+  <strong>A privacy-first, browser-based file conversion workspace.</strong><br />
+  Convert, process, and manage files with a clean interface — while keeping control of your files.
+</p>
+
+<p align="center">
+  <img src="docs/images/amconvert-preview.webp" alt="AmConvert application preview" width="100%" />
 </p>
 
 <p align="center">
@@ -18,7 +22,7 @@
 
 **AmConvert** is a web-based toolkit for everyday file conversion and processing. It brings common file tasks together in one place, with a focus on a simple workflow, a polished interface, and browser-side processing wherever practical.
 
-> **Live demo:** Coming soon — deployment has not been configured yet.
+> **Live demo:** GitHub Pages deployment is being set up.
 
 ## Features
 
@@ -84,30 +88,30 @@ The production-ready files are generated in the dist/ directory.
 
 ## Deployment
 
-AmConvert is a Vite application and can be deployed to static hosting providers that support Node-based builds.
+AmConvert is a Vite application and can be deployed to GitHub Pages or another static hosting provider.
 
 | Setting | Value |
 | --- | --- |
 | Build command | npm run build |
 | Output directory | dist |
-| Production branch | main |
+| Deployment branch | main |
 
-A public demo URL will be added here after deployment is completed.
+The public demo link will be added after GitHub Pages is enabled.
 
 ## Project structure
 
 ```text
 src/
-├── assets/       # Static assets
-├── components/   # Reusable UI components
-├── context/      # React context
-├── hooks/        # Custom hooks
-├── layouts/      # Application layouts
-├── pages/        # App pages
-├── services/     # Conversion and processing logic
-├── styles/       # Shared styles
-├── types/        # TypeScript declarations
-├── utils/        # Utilities
+├── assets/
+├── components/
+├── context/
+├── hooks/
+├── layouts/
+├── pages/
+├── services/
+├── styles/
+├── types/
+├── utils/
 ├── App.tsx
 └── main.tsx
 ```
@@ -118,7 +122,7 @@ AmConvert is under active development. Features, supported formats, and the inte
 
 ## Contributing
 
-Suggestions and bug reports are welcome. Since this repository is currently private, access is limited to invited collaborators.
+Suggestions, bug reports, and pull requests are welcome. Please open an issue to discuss substantial changes before submitting a pull request.
 
 ## License
 
