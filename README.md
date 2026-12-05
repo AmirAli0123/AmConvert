@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/images/amconvert-preview.webp" alt="AmConvert application preview" width="100%" />
+  <img src="docs/images/amconvert-preview.jpg" alt="AmConvert application preview" width="100%" />
 </p>
 
 <p align="center">
